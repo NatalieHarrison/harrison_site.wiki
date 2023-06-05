@@ -81,3 +81,17 @@
 * User accesses past items 
 * User adds sub items to main item 
 * User adds note to the item for more context
+
+### Data required 
+* Text from text-field that user enters
+
+### Actions user can perform in the UI
+* Add item
+* Remove item
+* Edit item
+* Look at completed tasks from the day
+* Move item from completed to uncompleted 
+
+### Actions/Reactions the system may perform in response to user action
+* The system will move the item to the correct box of completed or uncompleted
+* The system will display the item once added 
